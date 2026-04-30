@@ -8,6 +8,8 @@ marketing problems. Covers beginner and intermediate DLM methodology using
 - West & Harrison, *Bayesian Forecasting and Dynamic Models* (2nd ed.)
 - Petris et al., *Dynamic Linear Models with R*
 
+Requires Python 3.11+.
+
 ## Quickstart
 
 ```bash
