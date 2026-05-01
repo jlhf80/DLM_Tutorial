@@ -1,6 +1,6 @@
 # DLM Tutorial
 
-A self-contained Jupyter notebook series teaching **Dynamic Linear Models (DLMs)** through applied marketing and demand-forecasting problems. Students build intuition by doing — each notebook introduces theory, walks through a worked example, and ends with exercises and a mini-project.
+A self-contained Jupyter notebook series teaching **Dynamic Linear Models (DLMs)** through applied marketing and demand-forecasting problems. Readers build intuition by doing — each notebook introduces theory, walks through a worked example, and ends with exercises and a mini-project.
 
 ---
 
@@ -20,7 +20,6 @@ No prior time-series or state-space modeling experience is required. The series 
 
 By completing this tutorial, students will be able to:
 
-- Derive and implement the Kalman filter and RTS smoother from scratch
 - Fit local-level, local linear trend, and Fourier seasonal DLMs using `statsmodels`
 - Build dynamic regression models with time-varying coefficients
 - Estimate DLM parameters via maximum likelihood and discount factors
